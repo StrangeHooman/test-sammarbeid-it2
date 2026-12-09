@@ -2,7 +2,7 @@ action = 0
 while action < 100:
     action += 1
     print("!Action! ", end="")
-print("is this enough action?\n")
+print("\nis this enough action?\n")
 
 x = 1
 for i in range(0, 10):
